@@ -1,9 +1,9 @@
 # DiscordChatExporter
 
 [![Status](https://img.shields.io/badge/status-maintenance-ffd700.svg)](https://github.com/nukecat/.github/blob/prime/docs/project-status.md)
-[![Build](https://img.shields.io/github/actions/workflow/status/Tyrrrz/DiscordChatExporter/main.yml?branch=prime)](https://github.com/nukecat/DiscordChatExporter/actions)
-[![Release](https://img.shields.io/github/release/Tyrrrz/DiscordChatExporter.svg)](https://github.com/nukecat/DiscordChatExporter/releases)
-[![Downloads](https://img.shields.io/github/downloads/Tyrrrz/DiscordChatExporter/total.svg)](https://github.com/nukecat/DiscordChatExporter/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/nukecat/DiscordChatExporter/main.yml?branch=prime)](https://github.com/nukecat/DiscordChatExporter/actions)
+[![Release](https://img.shields.io/github/release/nukecat/DiscordChatExporter.svg)](https://github.com/nukecat/DiscordChatExporter/releases)
+[![Downloads](https://img.shields.io/github/downloads/nukecat/DiscordChatExporter/total.svg)](https://github.com/nukecat/DiscordChatExporter/releases)
 
 <p align="center">
     <img src="favicon.png" alt="Icon" />
